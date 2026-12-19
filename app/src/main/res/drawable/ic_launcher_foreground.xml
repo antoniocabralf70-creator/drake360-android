@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder: silhueta de dragão roxa. Refinar o desenho depois. -->
+<vector xmlns:android="http://schemas.android.com/apk/res-auto"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M54,20 L63,34 L80,28 L72,44 L88,52 L72,58 L80,74 L63,68 L54,84 L45,68 L28,74 L36,58 L20,52 L36,44 L28,28 L45,34 Z" />
+    <path
+        android:fillColor="#0B0612"
+        android:pathData="M50,46 A4,4 0 1,1 50,46.01 Z" />
+    <path
+        android:fillColor="#0B0612"
+        android:pathData="M58,46 A4,4 0 1,1 58,46.01 Z" />
+</vector>

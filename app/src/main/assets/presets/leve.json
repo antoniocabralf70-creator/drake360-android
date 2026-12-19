@@ -1,0 +1,10 @@
+{
+  "_aviso": "Preset ainda NÃO ligado ao núcleo. Os nomes dos campos serão mapeados para as opções reais do núcleo depois da integração.",
+  "nome": "Leve",
+  "escala_resolucao": 1,
+  "fps_alvo": 30,
+  "pular_quadros": true,
+  "sombras": "baixa",
+  "filtro_texturas": "desligado",
+  "anti_aliasing": "desligado"
+}

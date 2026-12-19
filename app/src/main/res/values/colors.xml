@@ -1,0 +1,9 @@
+<resources>
+    <color name="drake_bg">#0B0612</color>
+    <color name="drake_surface">#1A1026</color>
+    <color name="drake_purple">#7B2FBE</color>
+    <color name="drake_purple_light">#A855F7</color>
+    <color name="drake_text">#F3E8FF</color>
+    <color name="drake_muted">#9C8AB8</color>
+    <color name="ic_launcher_background">#0B0612</color>
+</resources>

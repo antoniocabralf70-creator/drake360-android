@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Drake360" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/drake_bg</item>
+        <item name="android:statusBarColor">@color/drake_bg</item>
+        <item name="android:navigationBarColor">@color/drake_bg</item>
+        <item name="android:colorAccent">@color/drake_purple_light</item>
+    </style>
+</resources>
